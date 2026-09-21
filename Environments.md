@@ -2,17 +2,15 @@
 URL: `https://dev.api.pharma-connect.in/`
 Governed by user: `sameena_dev`
 
-### Run In background using pm2
+### Run In background using pm2 (this can only be run by the user: `github-act-cicd`)
 ```
 pm2 start 1
 ```
-this can only be run by the user: `github-act-cicd`
-
-### stop background process running using pm2
+### stop background process running using pm2 (this can only be run by the user: `github-act-cicd`)
 ```
 pm2 stop 1
 ```
-### restart background process running using pm2
+### restart background process running using pm2 (this can only be run by the user: `github-act-cicd`)
 ```
 pm2 restart 1
 ```
