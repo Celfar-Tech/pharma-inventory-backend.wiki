@@ -52,3 +52,10 @@ Test and Restart
 sudo nginx -t
 sudo systemctl restart nginx
 ```
+
+### Obtain SSL Certificate for the Subdomain
+
+Run Certbot to generate the SSL certificate and automatically update your Nginx configuration for dev.app.pharma-connect.in:
+```
+sudo certbot --nginx -d dev.app.pharma-connect.in
+```
