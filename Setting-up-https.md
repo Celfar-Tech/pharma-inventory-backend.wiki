@@ -1,6 +1,6 @@
 ## Setting up https in Node.js App
 
-###Point your domain to your VPS (DNS Setup)
+### Point your domain to your VPS (DNS Setup)
 - Log in to the domain registrar where you purchased pharma-connect.in.
 - Navigate to the DNS Management or Name Servers section.\
 - Create an A Record with the Host/Name set to @ (or leave it blank) and the Value set to your VPS's public IP address.
