@@ -13,3 +13,5 @@ Yields below outcome
 ```
 SELECT * FROM cron.job_run_details ORDER BY start_time DESC LIMIT 5;
 ```
+
+All the above commands can be executed only by super users
