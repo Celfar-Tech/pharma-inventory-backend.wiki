@@ -1,5 +1,10 @@
 ### Materialized view refresh implemented using pg_cron
 
+### Login as super user in `root@129.121.135.236`
+```
+sudo -i -u postgres psql
+```
+
 ```
 SELECT * FROM cron.job;
 ```
